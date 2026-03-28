@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fundamental Web Programming Lab5.1</title>
+</head>
+<style>
+    * { 
+        box-sizing: border-box; 
+    }
+    body { 
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+        padding: 20px; 
+    }
+    
+    .column {
+        float: left;
+        width: 25%;
+        padding: 10px;
+    }
+
+    .row::after {
+        content: "";
+        clear: both;
+        display: table;
+    }
+
+    .card {
+        border: 1px solid #ddd;
+        border-radius: 8px;
+        padding: 15px;
+        box-shadow: 5px 5px 10px lightgray;
+    }
+
+    h2 {
+        font-size: 2rem;
+        margin-bottom: 10px;
+    }
+
+    h3 {
+        margin-top: 50px;
+        margin-bottom: 15px;
+    }
+
+    h4 {
+        margin-top: 5px;
+    }
+
+    .read-more {
+        color: #007BFF;
+        font-weight: bold;
+    }
+
+    @media screen and (max-width: 700px) {
+        .column {
+            width: 100%;
+        }
+    }
+</style>
+</head>
+<body>
+    <h2>Top 10 Programming Languages for 2025</h2>
+    <p>
+        The programming landscape is evolving rapidly, with certain languages dominating due to their versatility, demand, and alignment with emerging technologies.
+        Below are the top 10 programming languages projected to lead in 2025, based on popularity, job demand, and future trends.
+    </p>
+    
+    <h3>Languages</h3>
+    <div class="row">
+        <div class="column">
+            <div class="card">
+                <h4>Python</h4>
+                <p>
+                    Python remains the most popular language due to its simplicity, versatility, and extensive libraries.
+                    It is widely used in data science, machine learning, web development, and automation.
+                </p>
+                <a href="https://www.python.org/" class="read-more" target="_blank">Read more →</a>
+            </div>
+        </div>
+        <div class="column">
+            <div class="card">
+                <h4>JavaScript</h4>
+                <p>
+                    JavaScript is essential for web development, powering both front-end (via frameworks like React) and back-end (via Node.js).
+                </p>
+                <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" class="read-more" target="_blank">Read more →</a>
+            </div>
+        </div>
+        <div class="column">
+            <div class="card">
+                <h4>Java</h4>
+                <p>
+                    Java remains a staple for enterprise applications, Android development, and large-scale systems.
+                    Its platform independence and robust frameworks like Spring make it a favorite among enterprise.
+                </p>
+                <a href="https://www.java.com/" class="read-more" target="_blank">Read more →</a>
+            </div>
+        </div>
+        <div class="column">
+            <div class="card">
+                <h4>C++</h4>
+                <p>
+                    C++ excels in performance-critical applications like game development, real-time simulations, and system programming.
+                </p>
+                <a href="https://isocpp.org/" class="read-more" target="_blank">Read more →</a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

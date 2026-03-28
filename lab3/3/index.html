@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fundamental Web Programming Lab3.3</title>
+</head>
+<style>
+    body {
+            font-family: 'Sarabun', sans-serif;
+            background-color: lightblue;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 40px;
+            margin: 0;
+        }
+
+    h1 {
+            color: #333;
+            font-size: 2rem;
+            margin-bottom: 20px;
+        }
+        
+    table {
+            background-color: whitesmoke;
+            border-collapse: collapse;
+            border-radius: 2%;
+            width: 80%;
+            max-width: 600px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        }
+
+    th, td {
+            padding: 12px 15px;
+            text-align: center;
+        }
+
+    th {
+
+            background-color: lightseagreen;
+            color: white;
+        }
+
+    button {
+            margin-top: 20px;
+            padding: 10px 20px;
+            background-color: cornflowerblue;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+    button:hover {
+            background-color: #45a049;
+        }
+</style>
+<body onload="setupTable()"> 
+    <h1 class="table-title">ระบบตัดเกรด</h1>
+    <table>
+        <tr>
+            <th>ลำดับ</th>
+            <th>ชื่อ</th>
+            <th>คะแนน</th>
+            <th>เกรด</th>
+        </tr>
+        <tbody id="table-body"></tbody>
+    </table>
+
+    <button onclick="calculateGrade()">คำนวณเกรด</button>
+
+    <script>
+        let names = ["ยอยักษ์", "รอเรือ", "ลอลิง", "วอแหวน", "ฬอจุฬา", "สอเสือ", "ศอศาลา","ษอฤาษี"];
+        let scores = [];
+
+        function setupTable() {
+            let tbody = document.getElementById("table-body");
+            let html = "";
+
+            for (let i = 0; i < names.length; i++) {
+                let randomScore = Math.floor(Math.random() * 61) + 40;
+                scores.push(randomScore);
+
+                html += `<tr>
+                            <td>${i + 1}</td>
+                            <td>${names[i]}</td> <td>${randomScore}</td>
+                            <td id="grade-${i}" style="font-weight:bold">-</td> </tr>`;
+            }
+            tbody.innerHTML = html;
+        }
+
+        function calculateGrade() {
+            for (let i = 0; i < scores.length; i++) {
+                let s = scores[i];
+                let g = "";
+
+                if (s >= 80) {
+                    g = "A"; 
+                }
+                else if (s >= 70) {
+                    g = "B";
+                }
+                else if (s >= 60) { 
+                    g = "C"; 
+                }
+                else if (s >= 50) { 
+                    g = "D"; 
+                }
+                else { 
+                    g = "F"; 
+                }
+
+                let grade = document.getElementById("grade-" + i);
+                grade.innerText = g;
+            }
+        }
+    </script>
+</body>
+</html>

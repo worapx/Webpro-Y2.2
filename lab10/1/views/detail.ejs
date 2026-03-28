@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<%- include("head") %>
+
+<style>
+    body {
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: 20px;
+    }
+</style>
+
+<body>
+    <div class="detail-container">
+        <div class="detail-card">
+            <h1>Products <%=data.product_id%> Detail</h1>
+            <img src="<%=data.image_url%>" alt="">
+
+            <h2><%=data.name%></h2>
+            <p class="detail-des">Description : <%=data.description%></p>
+            <p>Price : <%=data.price%></p>
+            <p>Amount : <%=data.quantity%></p>
+            <a href="/"><button>Go Back</button></a>
+        </div>
+    </div>
+</body>
+</html>

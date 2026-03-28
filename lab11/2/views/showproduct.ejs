@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fundamental Web Programming Lab11.2</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+    <body>
+    <nav>
+        <a href="/">Menu</a>
+        <a href="/cart">Cart</a>
+    </nav>
+
+    <h1>AUNTIE-AUN Restuarant</h1>
+    <div class="container">
+        <% data.forEach((item)=>{ %>
+        <div class="card">
+            <img src="<%=item.image_url%>" alt="">
+            <h2><%=item.name%></h2>
+            <p><%=item.description%></p>
+            <p style="color: red;">Price: <%=item.price%> THB</p>
+            <a href="/add-to-cart/<%= item.product_id %>"><button>Add to Cart</button></a>
+        </div>
+        <% }); %> 
+    </div>
+</body>
+</html>

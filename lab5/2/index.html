@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fundamental Web Programming Lab5.2</title>
+</head>
+<style>
+    * { 
+        box-sizing: border-box; 
+    }
+    body { 
+        padding: 0 5% 0 5%;
+        max-width: 100%;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+    
+    .gallery-item {
+        float: left;
+        width: 25%;
+        padding: 5px;
+        text-align: center;
+    }
+
+    img {
+        width: 100%;           
+        aspect-ratio: 1 / 1; 
+        object-fit: cover;
+        border: 1px solid #ddd;
+        display: block;
+        border-radius: 5%;
+    }
+
+    p {
+        font-size: 1rem;
+    }
+
+    h2 {
+        margin-bottom: 15px;
+        font-size: 1.5rem;
+    }
+
+    .row::after { 
+        content: ""; 
+        clear: both; 
+        display: table; 
+    }
+
+    @media screen and (max-width: 900px) {
+        .gallery-item { width: 50%; }
+    }
+
+    @media screen and (max-width: 600px) {
+        .gallery-item { width: 100%; }
+    }
+    </style>
+</head>
+<body>
+    <h2>My Dogs Image Gallery</h2>
+    <div class="row">
+        <div class="gallery-item"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbknkXvcX9VjJ3MT8xWi5jvshuppnAKkNTGg&s"><p>Samoyed in red hoodie</p></div>
+        <div class="gallery-item"><img src="https://i.pinimg.com/736x/bf/81/70/bf8170425944cc15a55608d846dd4c10.jpg"><p>Samoyed likes rose</p></div>
+        <div class="gallery-item"><img src="https://i.pinimg.com/736x/4f/9f/96/4f9f96ee5736eb523ef844290bf45dd9.jpg"><p>Big nose Samoyed</p></div>
+        <div class="gallery-item"><img src="https://i.pinimg.com/736x/c2/af/94/c2af9434ac0a8a16567e827577d2bd4e.jpg"><p>Hot-Nerd Samoyed</p></div>
+    </div>
+    <div class="row">
+        <div class="gallery-item"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcdVYcSFepl_WYuSaTBwC7pmwziWdeZhTLKA&s"><p>Siberian Husky</p></div>
+        <div class="gallery-item"><img src="https://i.pinimg.com/736x/bd/06/7c/bd067c0ab138eb7a8ca6edc7c1f5c18c.jpg"><p>Sleeping Husky</p></div>
+        <div class="gallery-item"><img src="https://i.pinimg.com/236x/e1/2c/e5/e12ce53ac4e97a2eb7ac6886a76d01b3.jpg"><p>Siberian's cult leader</p></div>
+        <div class="gallery-item"><img src="https://img.buzzfeed.com/buzzfeed-static/static/2017-05/9/2/asset/buzzfeed-prod-fastlane-01/sub-buzz-1954-1494312384-1.jpg?downsize=900:*&output-format=auto&output-quality=auto"><p>Fluffy Husky</p></div>
+    </div>
+</body>
+</html>

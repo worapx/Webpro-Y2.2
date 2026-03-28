@@ -1,0 +1,131 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 10px;
+}
+
+img {
+    width: 100%;
+    aspect-ratio: 2/1;
+    object-fit: cover;
+}
+
+h1 {
+    color: #007bff;
+    text-align: center;
+    font-size: 50px;
+    margin-bottom: 5px;
+}
+
+h2 {
+    font-size: 25px;
+    margin-bottom: 0;
+}
+
+p {
+    font-size: 20px;
+}
+
+nav {
+    align-self: center;
+    display: flex;
+    gap: 50px;
+    margin-top: 20px;
+    background-color: #00952d;
+    padding: 10px;
+    border-radius: 5px;
+    color: white;
+    font-size: 30px;
+    justify-content: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none; 
+    background-color: transparent;
+    padding: 10px;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    padding: 20px;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    background-color: white;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    border-radius: 5px;
+    padding: 20px;
+}
+
+.card a {
+    display: block;
+    margin-top: auto;
+}
+
+button{
+    color: white;
+    background-color: dodgerblue;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+    border-radius: 5px;
+    width: 100%;
+}
+
+button:hover{
+    background-color: rgb(0, 0, 138);
+}
+
+table {
+    width: 100%;
+    border: 1px solid lightgrey;
+    border-collapse: collapse;
+    padding: 10px;
+    margin-top: 20px;
+}
+
+table tr:nth-child(even) {
+    background-color: whitesmoke;
+}
+
+th, td{
+    text-align: left;
+    border: 1px solid lightgray;
+    padding: 15px;
+    font-size: 30px;
+}
+
+th {
+    background-color: dodgerblue;
+    color: white;
+}
+
+.clear-btn {
+    color: white;
+    background-color: purple;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 20px;
+    margin-top: 10px;
+}
+
+.clear-btn:hover{
+    background-color: rgb(66, 0, 66);
+}
+
+a[href="/clear-cart"] {
+    display: block;          
+    width: fit-content;      
+    margin: 30px auto;      
+    text-decoration: none;   
+}
+
+
+

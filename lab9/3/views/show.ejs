@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+    <%- include("head") %>
+<body>
+    <!-- เพิ่มรายการคำสั่งซื้อใหม่ -->
+    <%- include("form") %>
+
+    <!-- รายการคำสั่งซื้อ -->
+    <h1>รายการคำสั่งซื้อ</h1>
+    <table>
+        <tr>
+            <th>ID</th>
+            <th>ลูกค้า</th>
+            <th>สินค้า</th>
+            <th>สถานะ</th>
+            <th>เปลี่ยนสถานะ</th>
+        </tr>
+        <% data.forEach(function(order) { %>
+        <tr>
+            <td><%= order.ID %></td>
+            <td><%= order.Customer %></td>
+            <td><%= order.Product %></td>
+            <td><%= order.Status %></td>
+            <td>
+                <form action="/update" method="POST">
+                    <input type="hidden" name="id" value="<%= order.ID %>">
+                    <select name="status">
+                        <option value="รอดำเนินการ" <%= order.Status === 'รอดำเนินการ' ? 'selected' : '' %>>รอดำเนินการ</option>
+                        <option value="กำลังจัดส่ง" <%= order.Status === 'กำลังจัดส่ง' ? 'selected' : '' %>>กำลังจัดส่ง</option>
+                        <option value="จัดส่งแล้ว" <%= order.Status === 'จัดส่งแล้ว' ? 'selected' : '' %>>จัดส่งแล้ว</option>
+                        <option value="ยกเลิก" <%= order.Status === 'ยกเลิก' ? 'selected' : '' %>>ยกเลิก</option>
+                    </select>
+                    <button type="submit" class="update">อัปเดต</button>
+                </form>
+            </td>
+        </tr>
+        <% }); %>
+    </table>
+</body>
+</html>

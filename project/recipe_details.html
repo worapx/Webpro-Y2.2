@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cooking 277 - Recipe Details</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">Cooking 277</div>
+        <nav>
+            <a href="index.html" class="icon-link">
+                🏠 <span class="nav-text">หน้าแรก</span>
+            </a>
+        </nav>
+    </header>
+
+    <div class="container recipe-container">
+        <h1 id="recipe-name" class="recipe-title">กำลังโหลด...</h1>
+
+        <div class="recipe-content">
+            <div class="left-col">
+                <img id="recipe-img" src="" alt="Food Image" class="main-recipe-img">
+                <div class="story-box">
+                    <h3>💡เกร็ดน่ารู้</h3>
+                    <p id="recipe-story">...</p>
+                    <br>
+                    <a id="recipe-ref" href="#" target="_blank" class="ref-link-small">🔗แหล่งที่มาข้อมูล</a>
+                </div>
+            </div>
+
+            <div class="right-col">
+                <h3>📝ส่วนผสม</h3>
+                <ul id="ingredient-list">
+                    </ul>
+            </div>
+        </div>
+
+        <hr>
+
+        <div class="step-section">
+            <h3>🍳วิธีทำ</h3>
+            
+            <div class="step-display-box">
+                <div class="step-header">
+                    <span id="step-count">Step 1</span>
+                </div>
+                <p id="step-text">...</p>
+            </div>
+
+            <div class="step-controls">
+                <button id="prev-btn" class="btn btn-step" onclick="changeStep(-1)" disabled>❮ ย้อนกลับ</button>
+                <button id="next-btn" class="btn btn-step" onclick="changeStep(1)">ขั้นตอนถัดไป ❯</button>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>67070277 วรภา พุ่มฉัตร</p>
+        <a href="mailto:67070277@kmitl.ac.th">📥ติดต่อผู้รับผิดชอบ</a>
+    </footer>
+
+    <script src="script.js"></script> 
+</body>
+</html>

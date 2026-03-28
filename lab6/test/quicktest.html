@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="div1"></div>
+        <h1>Order Details</h1>
+        <h2 id="orderID"></h2>
+        <h2 id="date"></h2>
+        <h2 id="customer"></h2>
+        <table>
+            <tr>
+                <th>ID</th>
+                <th>Product</th>
+                <th>Quantity</th>
+                <th>Price</th>
+                <th>Total</th>
+            </tr>
+
+            <tr>
+                <td></td>
+                <td id="product"></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+        </table>
+
+        <script>
+           function orders(data) {
+                // your code 
+                let orderID = data.orderId;
+                document.getElementById("orderID").innerHTML = "Order ID: " + orderID;
+
+                let orderDate = data.orderDate;
+                document.getElementById("date").innerHTML = "Order Date: " + orderDate;
+
+                let customer = data.customer.name;
+                document.getElementById("customer").innerHTML = "Customer: " + customer;
+
+                let product = data.items.name;
+                document.getElementById("product").innerHTML = product;
+
+                // let table = "";
+                // data.items.forEach(function(item) {
+                //     let total = item.quantity * item.price;
+                //     table += "<tr>";
+                //     table += "<td>" + item.id + "</td>";
+                //     table += "<td>" + item.product + "</td>";
+                //     table += "<td>" + item.quantity + "</td>";
+                //     table += "<td>" + item.price.toFixed(2) + "</td>";
+                //     table += "<td>" + total.toFixed(2) + "</td>";
+                //     table += "</tr>";
+                // });
+
+                document.querySelector("table").innerHTML = table;
+            }
+
+            fetch('order.json')
+                .then(response => response.json())
+                .then(data => orders(data))
+                .catch(error => console.log('error', error));
+
+            
+        </script>      
+</body>
+</html>

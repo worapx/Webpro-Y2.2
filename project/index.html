@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>67070277 - Cooking Recipes</title>
+    <link rel="stylesheet" href="style.css"> 
+</head>
+<body>
+
+    <header>
+        <div class="logo">Cooking 277</div>
+        
+        <nav>
+            <select class="nav-dropdown" onchange="if (this.value) window.location.href=this.value" autocomplete="off">                <option value="" selected disabled>🍫เลือกเมนูอาหาร...</option>
+                <option value="recipe_details.html?id=0">บราวนี่</option>
+                <option value="recipe_details.html?id=1">เค้กกล้วยหอม</option>
+                <option value="recipe_details.html?id=2">บัวลอยไข่หวานสายรุ้ง</option>
+                <option value="recipe_details.html?id=3">กล้วยบวชชี</option>
+                <option value="recipe_details.html?id=4">ขนมชั้น</option>
+                <option value="recipe_details.html?id=5">แตงโมเกล็ดหิมะ</option>
+                <option value="recipe_details.html?id=6">ทีรามิสุ</option>
+                <option value="recipe_details.html?id=7">ชีสเค้ก</option>
+                <option value="recipe_details.html?id=8">เค้กโอรีโอ้</option>
+                <option value="recipe_details.html?id=9">บลูเบอรี่ชีสพาย</option>
+                <option value="recipe_details.html?id=10">สาคูเปียกข้าวโพด</option>
+            </select>
+            <a href="reference.html" class="ref-link icon-link">
+                📖 <span class="nav-text">เอกสารอ้างอิง</span>
+            </a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-text">
+            <h1>Welcome to Cooking 277</h1>
+            <p>
+                มากกว่าความอร่อย คือเรื่องราวที่ลงตัว<br>
+                รวมสูตรอาหารและขนมหวาน พร้อมเกร็ดความรู้ที่คัดสรรมาเพื่อคุณ
+            </p>
+        </div>
+    </section>
+
+    <section class="container" style="position: relative;"> <h2>เมนูแนะนำ</h2>    
+        <button class="nav-btn prev-btn" onclick="scrollMenu(-1)">&#10094;</button>
+            <div class="menu-slider" id="menuSlider">
+                <div class="menu-card">
+                    <img src="https://acleanbake.com/wp-content/uploads/2020/09/DK6A1509-scaled.jpg" alt="รูปบราวนี่">
+                    <h3>บราวนี่</h3>
+                    <a href="recipe_details.html?id=0" class="btn">ดูวิธีทำ</a>
+                </div>
+
+                <div class="menu-card">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBH2LPWv7C0AWMeEJo0WmV9CWymNG7iq3kcg&s" alt="รูปเค้กกล้วยหอม">
+                    <h3>เค้กกล้วยหอม</h3>
+                    <a href="recipe_details.html?id=1" class="btn">ดูวิธีทำ</a>
+                </div>
+
+                <div class="menu-card">
+                    <img src="https://i.ytimg.com/vi/55c1q4FtLh8/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLABXu0kBxObKrWHvrI7wEtJFfKmBA" alt="รูปบัวลอย">
+                    <h3>บัวลอยไข่หวานสายรุ้ง</h3>
+                    <a href="recipe_details.html?id=2" class="btn">ดูวิธีทำ</a>
+                </div>
+
+                <div class="menu-card">
+                    <img src="https://f.ptcdn.info/159/061/000/pizvlx1yv4XE3oI6Vw5P-o.jpg" alt="รูปกล้วยบวชชี">
+                    <h3>กล้วยบวชชี</h3>
+                    <a href="recipe_details.html?id=3" class="btn">ดูวิธีทำ</a>
+                </div>
+
+                <div class="menu-card">
+                    <img src="https://ideapunsuk.com/wp-content/uploads/2024/04/1-6-1024x945.jpg" alt="รูปขนมชั้น">
+                    <h3>ขนมชั้น</h3>
+                    <a href="recipe_details.html?id=4" class="btn">ดูวิธีทำ</a>
+                </div>
+
+                <div class="menu-card">
+                    <img src="https://img.kapook.com/u/surauch/cook1/watermalon-1.jpg" alt="รูปแตงโมเกล็ดหิมะ">
+                    <h3>แตงโมเกล็ดหิมะ</h3>
+                    <a href="recipe_details.html?id=5" class="btn">ดูวิธีทำ</a>
+                </div>
+
+                <div class="menu-card">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgDE9n33wuB5wBGx4KXdFLqF0TgohtxceHHA&s" alt="รูปทีรามิสุ">
+                    <h3>ทีรามิสุ</h3>
+                    <a href="recipe_details.html?id=6" class="btn">ดูวิธีทำ</a>
+                </div>
+
+                <div class="menu-card">
+                    <img src="https://image.makewebcdn.com/makeweb/m_1920x0/K5HN2G4Kq/howto/download.jpg" alt="รูปชีสเค้ก">
+                    <h3>ชีสเค้ก (Jerry Cheesecake)</h3>
+                    <a href="recipe_details.html?id=7" class="btn">ดูวิธีทำ</a>
+                </div>
+
+                <div class="menu-card">
+                    <img src="https://whatgreatgrandmaate.com/wp-content/uploads/2024/01/oreo-mug-cake-sq.jpg" alt="รูปเค้กโอรีโอ้">
+                    <h3>เค้กโอรีโอ้</h3>
+                    <a href="recipe_details.html?id=8" class="btn">ดูวิธีทำ</a>
+                </div>
+
+                <div class="menu-card">
+                    <img src="https://www.crazyforcrust.com/wp-content/uploads/2022/05/blueberry-cheesecake-5.jpg" alt="รูปบลูเบอรี่ชีสพาย">
+                    <h3>บลูเบอรี่ชีสพาย</h3>
+                    <a href="recipe_details.html?id=9" class="btn">ดูวิธีทำ</a>
+                </div>
+
+                <div class="menu-card">
+                    <img src="https://img-global.cpcdn.com/recipes/c34956ecad3775f4/680x781cq80/%E0%B8%A3%E0%B8%9B-%E0%B8%AB%E0%B8%A5%E0%B8%81-%E0%B8%82%E0%B8%AD%E0%B8%87-%E0%B8%AA%E0%B8%95%E0%B8%A3-%E0%B8%82%E0%B8%99%E0%B8%A1%E0%B8%AB%E0%B8%A7%E0%B8%B2%E0%B8%99%E0%B8%AA%E0%B8%B2%E0%B8%84%E0%B9%80%E0%B8%9B%E0%B8%A2%E0%B8%81%E0%B8%82%E0%B8%B2%E0%B8%A7%E0%B9%82%E0%B8%9E%E0%B8%94.jpg" alt="รูปสาคูเปียก">
+                    <h3>สาคูเปียกข้าวโพด</h3>
+                    <a href="recipe_details.html?id=10" class="btn">ดูวิธีทำ</a>
+                </div>
+            </div>
+        <button class="nav-btn next-btn" onclick="scrollMenu(1)">&#10095;</button>
+    </section>
+
+    <footer>
+        <p>67070277 67070277 วรภา พุ่มฉัตร</p>
+        <a href="mailto:67070277@kmitl.ac.th">📥ติดต่อผู้รับผิดชอบ</a>
+    </footer>
+
+    <script src="script.js"></script> 
+</body>
+</html>

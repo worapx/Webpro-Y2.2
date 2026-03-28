@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+
+<%- include("head") %>
+
+<body>
+    <!-- heaher -->
+    <h1>User Details</h1>
+
+    <!-- Content -->
+    <% data.forEach((item) => { %>
+        <p><strong>ID:</strong> <%= item.id %></p>
+        <p><strong>First Name:</strong> <%= item.first_name %></p>
+        <p><strong>Last Name:</strong> <%= item.last_name %></p>
+        <p><strong>Username:</strong> <%= item.username %></p>
+        <p><strong>Email:</strong> <%= item.email %></p>
+    <% }); %>
+
+    <a href="/">Back to User List</a>
+</body>
+
+</html>

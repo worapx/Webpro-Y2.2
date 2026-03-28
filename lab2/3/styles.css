@@ -1,0 +1,69 @@
+/* --- ข้อกำหนด 1: ปฏิทินต้องอยู่ตรงกลางจอ --- */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.container {
+    width: 75%;
+    background-color: white;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+}
+
+.month {
+    font-size: 2.5em;
+    font-weight: bold;
+    margin-bottom: 20px;
+    padding-left: 10px;
+    padding-top: 0;
+}
+
+.calendar {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr); 
+    gap: 5px;
+    text-align: center;
+}
+
+.header {
+    font-weight: bold;
+    padding: 10px 5px;
+    background-color: rgb(192, 222, 232);
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.current {
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 1.2em;
+    font-weight: 500;
+    aspect-ratio: 1 / 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: default;
+    background-color: white;
+    color: #333333;
+}
+
+.other {
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 1.2em;
+    font-weight: 500;
+    aspect-ratio: 1 / 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: default;
+    background-color:whitesmoke;
+    color: lightgrey;
+}

@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <title>Fundamental Web Programming Lab4.2</title>
+    <style>
+        body { 
+            font-family: 'Tahoma', sans-serif; 
+            padding: 20px; 
+            line-height: 1.6; 
+            font-size: 1rem;
+        }
+
+        .form-row { 
+            margin-bottom: 10px; 
+        }
+
+        label {
+            display: inline-block; 
+            width: 100px; 
+            font-weight: bold; 
+        }
+
+        input, select {
+            padding: 5px; 
+            width: 40%; 
+        }
+
+        select {
+            width: 43%; 
+        }
+
+        button { 
+            margin-top: 15px; 
+            padding: 5px 15px; 
+            cursor: pointer; 
+        }
+
+    </style>
+</head>
+<body>
+
+    <div id="form-container">
+        </div>
+
+    <script>
+        const translations = {
+            th: {
+                firstName: "ชื่อ:",
+                lastName: "นามสกุล:",
+                country: "ประเทศ:",
+                placeholder: "เลือกประเทศ",
+                countries: ["ไทย", "เวียดนาม", "ลาว", "มาเลเซีย", "สิงคโปร์", "ฟิลิปปินส์", "เมียนมาร์", "กัมพูชา", "บรูไน"],
+                btnText: "เปลี่ยนเป็นภาษาอังกฤษ",
+                nextLang: "en"
+            },
+            en: {
+                firstName: "First Name:",
+                lastName: "Last Name:",
+                country: "Country:",
+                placeholder: "Select a country",
+                countries: ["Thailand", "Vietnam", "Laos", "Malaysia", "Singapore", "Philippines", "Myanmar", "Cambodia", "Brunei"],
+                btnText: "Change to Thai",
+                nextLang: "th"
+            }
+        };
+
+        let currentLang = 'th';
+
+        function renderForm() {
+            const container = document.getElementById('form-container');
+            const langData = translations[currentLang];
+            
+            container.innerHTML = "";
+
+            function createField(labelText, type = "text") {
+                const div = document.createElement('div');
+                div.className = "form-row";
+                
+                const label = document.createElement('label');
+                label.textContent = labelText;
+                
+                const input = document.createElement('input');
+                input.type = type;
+
+                div.appendChild(label);
+                div.appendChild(input);
+                return div;
+            }
+
+            container.appendChild(createField(langData.firstName));
+            container.appendChild(createField(langData.lastName));
+
+            const countryRow = document.createElement('div');
+            countryRow.className = "form-row";
+            
+            const countryLabel = document.createElement('label');
+            countryLabel.textContent = langData.country;
+            
+            const select = document.createElement('select');
+            
+            const defaultOpt = document.createElement('option');
+            defaultOpt.textContent = langData.placeholder;
+            select.appendChild(defaultOpt);
+
+            langData.countries.forEach(name => {
+                const opt = document.createElement('option');
+                opt.value = name;
+                opt.textContent = name;
+                select.appendChild(opt);
+            });
+
+            countryRow.appendChild(countryLabel);
+            countryRow.appendChild(select);
+            container.appendChild(countryRow);
+
+            const btn = document.createElement('button');
+            btn.textContent = langData.btnText;
+            btn.onclick = () => {
+                currentLang = langData.nextLang;
+                renderForm(); // เรียกฟังก์ชันตัวเองเพื่อวาดฟอร์มใหม่ในภาษาที่เลือก
+            };
+            container.appendChild(btn);
+        }
+        renderForm();
+    </script>
+
+</body>
+</html>

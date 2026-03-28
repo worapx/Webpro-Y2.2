@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fundamental Web Programming Example Lab8</title>
+</head>
+<style>
+    body {
+        margin: 20px;
+    }
+
+    h1 {
+        color: navy;
+    }
+
+    form {
+        margin-top: 20px;
+    }
+    
+    input[type="text"] {
+        margin-bottom: 10px;
+        padding: 5px;
+        width: 200px;
+    }
+</style>
+<body>
+    <!-- public/form.html -->
+
+    <h1>Insert Instructor Data</h1>
+    <form action="/formget" method="GET">
+        ID : <input type="text" name="id"> <br>
+        Name : <input type="text" name="name"> <br>
+        Dept. Name : <input type="text" name="deptname"> <br>
+        Salary : <input type="text" name="salary"> <br>
+        <input type="submit" value="Submit">
+    </form>
+</body>
+</html>

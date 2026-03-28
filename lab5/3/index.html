@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8">
+    <title>Fundamental Web Programming Lab5.3</title>
+    
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            padding: 20px;
+            margin: 0;
+            background-color: #ffffff;
+        }
+
+        h2 {
+            margin-top: 0;
+            font-size: 2rem;
+            margin-bottom: 10px;
+        }
+
+        .row::after {
+            content: "";
+            clear: both;
+            display: table;
+        }
+
+        .animal-col {
+            float: left;
+            width: 25%; 
+            padding: 15px;
+        }
+
+        .animal-col img {
+            width: 100%;
+            height: auto;
+            max-width: 100%; 
+            aspect-ratio: 3 / 2; 
+            object-fit: cover;   
+            border-radius: 12px;
+            margin-bottom: 15px;
+        }
+
+        .animal-col h3 {
+            font-size: 1.2rem;
+            margin: 0;
+            color: #000;
+        }
+
+        .animal-col p {
+            font-size: 1rem;
+            color: #444;
+            text-align: justify;
+            margin-top: 5px;
+        }
+
+        p {
+            font-size: 1.25rem;
+            margin-bottom: 30px;
+        }
+
+        @media screen and (max-width: 1000px) {
+            .animal-col {
+                width: 50%;
+            }
+        }
+
+        @media screen and (max-width: 600px) {
+            .animal-col {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Top Biggest Animals</h2>
+    <p>Animals take many shapes and forms and come in a great diversity of sizes, from microscopic to the 30 m long blue whale! Whether you measure in terms of weight, height or length, there is no denying some animals are huge in comparison to others in their class.</p>
+
+    <div class="row">
+        <div class="animal-col">
+            <img src="https://images.unsplash.com/photo-1568430462989-44163eb1752f?auto=format&fit=crop&q=80&w=500" alt="Blue Whale">
+            <h3>1. Blue Whale</h3>
+            <p>The Blue whale is the largest animal of all time, reaching a weight of about 198 US tons (180 tonnes) and a length of 98 ft (30 m).</p>
+        </div>
+
+        <div class="animal-col">
+            <img src="https://plus.unsplash.com/premium_photo-1723449272912-adee3a8317d9?q=80&w=1032&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Colossal Squid">
+            <h3>2. Colossal Squid</h3>
+            <p>The size of the colossal squid is often exaggerated, with viral posts on the internet, but it is indeed the largest invertebrate on Earth.</p>
+        </div>
+
+        <div class="animal-col">
+            <img src="https://images.unsplash.com/photo-1557050543-4d5f4e07ef46?auto=format&fit=crop&q=80&w=500" alt="African Elephant">
+            <h3>3. African Elephant</h3>
+            <p>The largest living land animal is the African Elephant which can weigh up to 6,350 kg (7 tons) and grow to 35 ft in length.</p>
+        </div>
+
+        <div class="animal-col">
+            <img src="https://plus.unsplash.com/premium_photo-1661813434310-98cca4c9135e?q=80&w=1167&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Giraffe">
+            <h3>4. Giraffe</h3>
+            <p>At a height of 19 ft (5.8 m), the Giraffe is the tallest living animal on Earth; the neck alone is 6 ft (1.8 m) tall.</p>
+        </div>
+    </div>
+
+</body>
+</html>

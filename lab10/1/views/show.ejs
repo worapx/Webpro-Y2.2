@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<%- include("head") %>
+
+<body>
+    <h1>My Products</h1>
+    <div class="container">
+        <% data.forEach((item)=>{ %>
+        <div class="card">
+            <img src="<%=item.image_url%>" alt="">
+            <h2><%=item.name%></h2>
+            <p><%=item.description%></p>
+            <a href="/detail/<%=item.product_id%>"><button>Detail</button></a>
+        </div>
+        <% }); %> 
+    </div>
+</body>
+</html>

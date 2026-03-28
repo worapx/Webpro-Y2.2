@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/css/style.css">
+    <title>Phone Products</title>
+</head>
+    <!-- views/showproducts.ejs -->
+    <!-- 
+    รูปภาพอยู่ใน http://webdev.it.kmitl.ac.th/phone-images/ 
+    -->
+    <body>
+    <h1>Phone Products</h1>
+
+    <div class="navbar">
+        <a href="/">Home</a>
+        <a href="/product">Products</a>
+        <a href="/cart">Cart</a>
+    </div>
+
+    <div class="container">
+        <% data.forEach((item)=>{ %>
+            <div class="card">
+                <img src="http://webdev.it.kmitl.ac.th/phone-images/image-<%= 30+item.id %>.jpg" alt="<%= item.name %>" style="width:100%">
+                <h2><%= item.name %></h2>
+                <p>USD <%= item.price %></p>
+                <a href="/add-to-cart/<%= item.id %>"><button>Add to Cart</button></a>
+            </div>
+        <% }) %>
+    </div>
+</body>
+</html>

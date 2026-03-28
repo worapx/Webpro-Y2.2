@@ -1,0 +1,19 @@
+body {
+    font-family: sans-serif;
+}
+
+table,
+tr{
+    border: lightgray 1px solid;
+    border-collapse: collapse;
+    width: 100%;
+}
+
+th,td{
+    text-align: left;
+    padding: 10px;
+}
+
+#table tr:nth-child(odd){
+    background-color: whitesmoke;
+}

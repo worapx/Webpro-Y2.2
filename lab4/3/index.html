@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <title>Fundamental Web Programming Lab4.3</title>
+    <style>
+        body { 
+            font-family: 'Tahoma', sans-serif;
+            text-align: center; 
+            padding: 20px; 
+        }
+
+        .balance-box { 
+            font-size: 24px; 
+            margin-bottom: 20px; 
+        }
+
+        #totalBalance { 
+            font-weight: bold; 
+            display: block; 
+            font-size: 32px; 
+        }
+
+        .input-section { 
+            margin-bottom: 20px; 
+            background: #f4f4f4; 
+            padding: 15px; 
+            display: inline-block; 
+            border-radius: 5px; 
+        }
+
+        input, select, button { 
+            padding: 8px; 
+            margin: 2px; 
+        }
+
+        button { 
+            background-color: #28a745; 
+            color: white; 
+            border: none; 
+            cursor: pointer; 
+            border-radius: 5px;
+        }
+
+        button:hover { 
+            background-color: #218838; 
+        }
+
+        table { 
+            width: 80%; 
+            margin: 0 auto; 
+            border-collapse: collapse; 
+        }
+
+        th { 
+            background-color: #20c997; 
+            color: white; 
+            padding: 10px; 
+            border: 1px solid #ddd; 
+        }
+
+        td { 
+            padding: 8px; 
+            border: 1px solid #ddd; 
+        }
+    </style>
+</head>
+<body>
+
+    <h2>ตารางรายรับ-รายจ่าย</h2>
+    <div class="balance-box">
+        ยอดคงเหลือ
+        <span id="totalBalance">0</span>
+    </div>
+
+    <div class="input-section">
+        <input type="text" id="desc" placeholder="รายการ">
+        <input type="number" id="amount" placeholder="จำนวน">
+        <select id="type">
+            <option value="income">รายรับ</option>
+            <option value="expense">รายจ่าย</option>
+        </select>
+        <input type="date" id="date">
+        <button onclick="addItem()">เพิ่มรายการ</button>
+    </div>
+
+    <table id="recordTable">
+        <thead>
+            <tr>
+                <th>วันที่</th>
+                <th>รายการ</th>
+                <th>รายรับ</th>
+                <th>รายจ่าย</th>
+            </tr>
+        </thead>
+        <tbody></tbody>
+    </table>
+
+    <script>
+        let balance = 0;
+
+        function addItem() {
+            const desc = document.getElementById('desc').value;
+            const amount = parseFloat(document.getElementById('amount').value);
+            const type = document.getElementById('type').value;
+            const date = document.getElementById('date').value;
+
+            if (!desc || isNaN(amount) || !date) {
+                alert("กรุณากรอกข้อมูลให้ครบถ้วน");
+                return;
+            }
+
+            const tbody = document.querySelector('#recordTable tbody');
+            const row = tbody.insertRow();
+
+            // คำนวณยอดและกำหนดช่องรายรับ/รายจ่าย
+            let inc = 0, exp = 0;
+            if (type === 'income') {
+                inc = amount;
+                balance += amount;
+            } else {
+                exp = amount;
+                balance -= amount;
+            }
+
+            // เพิ่มข้อมูลลงตาราง
+            row.insertCell(0).textContent = date;
+            row.insertCell(1).textContent = desc;
+            row.insertCell(2).textContent = inc;
+            row.insertCell(3).textContent = exp;
+
+            // อัปเดตยอดคงเหลือ
+            document.getElementById('totalBalance').textContent = balance.toLocaleString();
+
+            // ล้างค่าใน Input
+            document.getElementById('desc').value = '';
+            document.getElementById('amount').value = '';
+        }
+    </script>
+</body>
+</html>
